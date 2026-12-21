@@ -1,0 +1,11 @@
+/.lake/
+*.olean
+*.olean.*
+*.ilean
+*.ir
+*.c.o
+*.so
+*.dylib
+*.dll
+*.log
+.DS_Store

@@ -1,0 +1,22 @@
+module
+
+public import LeanLibrary.ComplexDynamics.CriticalReturnTests.Result
+
+@[expose] public section
+noncomputable section
+
+namespace LeanLibrary.FiniteReturnFrontier
+
+open Complex Function Filter Set Metric Topology
+open scoped Topology
+open LeanLibrary.ClosedWake LeanLibrary.MarkedWake LeanLibrary.WakeBoundary LeanLibrary.WakePeriods
+open LeanLibrary.FourRayReturn LeanLibrary.MovingReturnBoundary LeanLibrary.ReturnMembership
+open LeanLibrary.SatelliteWakeMark LeanLibrary.LocalWake LeanLibrary.CriticalVisits
+open LeanLibrary.CharacteristicGap LeanLibrary.CanonicalRays LeanLibrary.FiniteFrontierTests
+open LeanLibrary.CriticalReturnTests
+open LeanLibrary.CompactSides LeanLibrary.FiniteSeparation LeanLibrary.FiniteCutCore
+open LeanLibrary.ParameterRays LeanLibrary.ClosedParameters LeanLibrary.DynamicalRays
+
+
+
+end LeanLibrary.FiniteReturnFrontier

@@ -1,0 +1,29 @@
+module
+
+public import LeanLibrary.ComplexDynamics.PhaseIndex.Result
+
+@[expose] public section
+noncomputable section
+
+namespace LeanLibrary.CriticalRoomCycle
+
+open Complex Function Filter Metric Set Topology
+open scoped Topology
+open LeanLibrary.ExteriorLogarithm LeanLibrary.TrappedReturn LeanLibrary.QuadraticPreimage
+open LeanLibrary.RoomSeparation LeanLibrary.CriticalSymmetry LeanLibrary.JuliaExpansion
+open LeanLibrary.ImmediateRegion
+open LeanLibrary.HalfPlanePullback
+open LeanLibrary.QuadraticContact LeanLibrary.ParabolicCriticalOrbit
+open LeanLibrary.PetalPullback
+open LeanLibrary.ImmediateCriticalValue
+open LeanLibrary.InteriorRooms
+open LeanLibrary.ClosedReturnMap LeanLibrary.ParabolicRoots LeanLibrary.PeriodicPointAccess
+open LeanLibrary.PetalPhases
+open LeanLibrary.PrimitiveAccessPair
+open LeanLibrary.RoomPhaseRigidity
+open LeanLibrary.FiniteRoomTree LeanLibrary.ProjectionOrbit
+open LeanLibrary.PhaseIndex
+
+
+
+end LeanLibrary.CriticalRoomCycle
