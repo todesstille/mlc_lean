@@ -54,7 +54,13 @@ import MlcLean.Paper1
 
 ## Part II · What is assumed
 
-Let $P_n=\prod_{j=1}^n q_j$. The uniform bound $\operatorname{diam}X_n\le C\exp(-c\sqrt{\log P_n})$ holds under [`LossBounds`](LeanLibrary/ComplexDynamics/UniformCopyRate/Inputs.lean), with the constants chosen before the word and its length. This permits arbitrarily large drops above the common threshold.
+Under [`LossBounds`](LeanLibrary/ComplexDynamics/UniformCopyRate/Inputs.lean), Theorem A gives the uniform bound
+
+$$
+\mathrm{diam}(X_n) \le C \exp(-c \sqrt{\log P_n}), \qquad P_n = \prod_{j=1}^{n} q_j.
+$$
+
+The constants are independent of the word and its length. The denominators may drop arbitrarily far as long as they remain above the common threshold.
 
 | Hypothesis in §2.4 | Lean definition | Sufficient condition proved in Lean |
 | --- | --- | --- |
